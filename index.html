@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nithya Gowda's Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Nithya Gowda’s Blog</h1>
+    <p>Sharing my learning journey</p>
+</header>
+
+<!-- ABOUT ME SECTION -->
+<div class="about">
+    <img src="profile.jpg" alt="Profile Photo">
+    <h2>About Me</h2>
+    <p>
+        I am Nithya Gowda. I am interested in technology, learning new skills,
+        and building small projects like this blog.
+    </p>
+</div>
+
+<!-- BLOG POST -->
+<div class="post">
+    <h2>My First Blog</h2>
+    <p class="meta">By Nithya Gowda | Jan 2026</p>
+    <p>
+        This is my first blog post created using HTML, CSS, and JavaScript.
+        I am learning web development step by step.
+    </p>
+
+    <!-- LIKE -->
+    <button onclick="likePost()">❤️ Like</button>
+    <span id="likeCount">0</span> Likes
+
+    <!-- COMMENT -->
+    <div class="comments">
+        <input type="text" id="commentInput" placeholder="Write a comment">
+        <button onclick="addComment()">Post</button>
+        <ul id="commentList"></ul>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Nithya Gowda | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
